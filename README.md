@@ -388,6 +388,7 @@ External products integrating channels, business objectives and creative/operati
 - [Uplane](https://www.ycombinator.com/companies/uplane) — YC profile describes business-outcome-oriented marketing automation.
 - [Absurd](https://www.ycombinator.com/companies/absurd) — AI creative/video advertising product reference.
 - [Lapis](https://www.ycombinator.com/companies/lapis) — Current YC profile describes advertising creation and operation; earlier launch material describes AI-search analytics. Reviewed 2026-09-30; no supported claim of native ChatGPT ad placement.
+- [Revenue Scout](https://revenuescout.ai/product/agents): First-party documentation for a hosted MCP that brings public social sales leads, source conversations and reply drafts into an agent workspace. People review and post replies from their own accounts. [Source review](docs/community-resource-reviews.md#revenue-scout), checked 2026-12-02.
 
 ### Form 3 — Conversational & Service Agents
 

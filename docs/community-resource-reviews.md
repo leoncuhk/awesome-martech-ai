@@ -38,3 +38,12 @@ Submitted by its maker, `DarkWorldCoder`, with Codex assistance. This is a first
 - Placement: AI-assisted experimentation, as an input to hypothesis development and planning a real test. Synthetic objections can suggest what to investigate; they do not replace representative customer evidence, randomized assignment or evaluation of actual outcomes.
 - Verification scope: inspected the pinned public documentation, license and MCP implementation and retrieved the saved demo. No fresh simulation, paid model call, provider authentication or connected-account operation was performed for this submission.
 - Limits: AI-generated reactions are hypotheses, not real customer feedback, validated demand or sales forecasts. This review establishes no independent predictive accuracy, causal lift, population representativeness, adoption, deployment reliability or security certification. Any business-effect claim needs separately documented real-world evidence.
+
+## Revenue Scout
+
+Submitted on behalf of Akii Technologies. The linked setup guide and plugin repository are first-party sources, checked 2026-12-02.
+
+- Evidence: the [public agent guide](https://revenuescout.ai/product/agents), the [plugin repository README](https://github.com/akii-technologies/revenue-scout-plugins/blob/763181955d70c74b10e377184d2b6281219f8f5c/README.md), and the [version 1.1.0 server manifest](https://github.com/akii-technologies/revenue-scout-plugins/blob/763181955d70c74b10e377184d2b6281219f8f5c/server.json).
+- Supported scope: an authorized agent can review saved leads from public social sources, read the source conversation and prepare reply drafts. Users review and post replies from their own accounts. Access depends on the connected account and granted scopes.
+- Placement: Independent Cross-Surface Agents, as a documented sales discovery workflow across public sources.
+- Verification scope: public guide and exact manifest inspected. Authenticated operation, security, customer adoption and business outcomes remain unverified in this review.

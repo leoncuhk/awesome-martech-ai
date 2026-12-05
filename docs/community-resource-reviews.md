@@ -38,3 +38,13 @@ Submitted by its maker, `DarkWorldCoder`, with Codex assistance. This is a first
 - Placement: AI-assisted experimentation, as an input to hypothesis development and planning a real test. Synthetic objections can suggest what to investigate; they do not replace representative customer evidence, randomized assignment or evaluation of actual outcomes.
 - Verification scope: inspected the pinned public documentation, license and MCP implementation and retrieved the saved demo. No fresh simulation, paid model call, provider authentication or connected-account operation was performed for this submission.
 - Limits: AI-generated reactions are hypotheses, not real customer feedback, validated demand or sales forecasts. This review establishes no independent predictive accuracy, causal lift, population representativeness, adoption, deployment reliability or security certification. Any business-effect claim needs separately documented real-world evidence.
+
+## Improvado MCP
+
+First-party source review submitted by an Improvado team member. Public sources checked on 2026-12-04.
+
+- Evidence. [Official setup guide](https://improvado.io/docs-section-topic/improvado-mcp), [official registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.improvado%2Fmcp/versions/latest), and the [README](https://github.com/tekliner/improvado-mcp/blob/44208ca3efb0ebbfb2cb3259deb63c44272e2b70/README.md), [server manifest](https://github.com/tekliner/improvado-mcp/blob/44208ca3efb0ebbfb2cb3259deb63c44272e2b70/server.json) and [license](https://github.com/tekliner/improvado-mcp/blob/44208ca3efb0ebbfb2cb3259deb63c44272e2b70/LICENSE) pinned to the 2026-12-01 documentation revision.
+- Supported scope. A hosted Streamable HTTP connector for campaign reporting using advertising, web analytics and CRM sources connected to an Improvado workspace. Results depend on workspace connections and permissions. The public repository contains setup files and documentation under MIT. The hosted implementation is proprietary.
+- Verification. An unauthenticated MCP initialize request to the manifest's endpoint returned HTTP 401 and the OAuth protected-resource metadata URL with scope `mcp:customer`. The check covered public OAuth discovery only.
+- Placement. A data connection for agent-building workflows, such as comparing campaign spend and conversions across channels.
+- Limits. No authenticated workspace queries, tool inventory, deployment reliability or business effects were verified.

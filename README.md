@@ -287,6 +287,7 @@ The major buying surfaces are Google Ads, Meta Ads, Amazon Ads, TikTok Ads, reta
 
 - [Multi-Armed Bandits for Creative Optimization](https://research.facebook.com/publications/bandit-optimization/) — Meta's approach to creative testing at scale.
 - [Dynamic Creative Optimization](https://www.thinkwithgoogle.com/marketing-strategies/automation/dynamic-creative-optimization/) — Google's framework for combinatorial creative.
+- [AI UGC video production costs](https://www.nolyn.ai/case-studies/ai-ugc-video-cost) — Vendor-reported comparison of 13 plans across nine providers and 13 Nolyn renders in December 2026. Clip length, resolution and plan utilization affect the estimates.
 
 ## Measurement Layer
 

@@ -398,6 +398,7 @@ Customer service, sales and proactive relationships can span conversations and t
 - [Intercom Fin](https://www.intercom.com/fin) — Customer-service agent reference.
 - [Cresta](https://cresta.com/) — Agent assistance and customer-interaction automation.
 - [Ada](https://www.ada.cx/) — Customer-service automation reference.
+- [Momentum AI](https://agents.needmomentum.com/ai-managed-agents/) - Vendor-published documentation describes managed inbound phone handling, inbox triage with do-not-contact rules, meeting follow-through, and weekly reporting with human sign-off; AI DBA module is labeled in testing, and quantitative outcomes are not independently audited.
 - [Cognigy](https://www.cognigy.com/) — Contact-center conversational platform reference.
 - [Parloa](https://www.parloa.com/) — Contact-center conversational platform reference.
 - [Hermes](https://www.buildwithhermes.com/integrations) — Vendor-described voice-agent platform for agencies, combining voice providers, CRM and per-client billing; private-beta product reference, with unverified deployment and business effects; [source review](docs/community-resource-reviews.md#hermes), 2026-09-30.

@@ -427,6 +427,8 @@ Context-heavy strategy, creative iteration and tool-mediated customer work are p
 
 **Two evaluation tracks:** (1) facts, policy compliance, tool correctness, idempotency, authorization and handoff; (2) incremental qualified sales, retention or contribution, with opt-outs, complaints and refunds. Commercial scale, task success and causal improvement cannot substitute for one another.
 
+- [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) — Test whether an agent retrieves the right sponsorship asking prices by comparing its median and quartiles for each format with the [publisher’s table](https://b2binfluencer.marketing/research/sponsorship-prices/) (first-party data checked 2026-12-21, with no evidence of negotiated prices or sales lift).
+
 ## Agent-Building Frameworks
 
 - [LangGraph](https://github.com/langchain-ai/langgraph) — Graph-based agent orchestration; common substrate for multi-step marketing agents.

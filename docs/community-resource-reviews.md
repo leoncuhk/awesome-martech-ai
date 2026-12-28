@@ -38,3 +38,11 @@ Submitted by its maker, `DarkWorldCoder`, with Codex assistance. This is a first
 - Placement: AI-assisted experimentation, as an input to hypothesis development and planning a real test. Synthetic objections can suggest what to investigate; they do not replace representative customer evidence, randomized assignment or evaluation of actual outcomes.
 - Verification scope: inspected the pinned public documentation, license and MCP implementation and retrieved the saved demo. No fresh simulation, paid model call, provider authentication or connected-account operation was performed for this submission.
 - Limits: AI-generated reactions are hypotheses, not real customer feedback, validated demand or sales forecasts. This review establishes no independent predictive accuracy, causal lift, population representativeness, adoption, deployment reliability or security certification. Any business-effect claim needs separately documented real-world evidence.
+
+## TokPortal
+
+Submitted by TokPortal. The vendor checked the following sources on 2026-12-28.
+
+- The [manifest](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/server.json) and [setup guide](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/README.md#get-your-first-quote) document the hosted and local MCP transports in version 1.25.10, published 2026-12-28. Both connect to a hosted service.
+- A team deciding whether to order a managed account can use read access to request a workspace-specific quote. The quote shows upfront and recurring costs. Ordering and publishing require separate actions. The [client implementation](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/src/index.ts) also supports dry runs to preview writes.
+- A safe evaluation can stop at the quote and compare its terms with the same workspace in the application. Access depends on credentials and permissions. These sources establish no independent evidence of publishing reliability, audience growth or incremental sales.

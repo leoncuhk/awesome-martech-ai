@@ -282,6 +282,7 @@ The major buying surfaces are Google Ads, Meta Ads, Amazon Ads, TikTok Ads, reta
 - [Customer.io](https://customer.io/) — Developer-friendly lifecycle messaging.
 - [OneSignal](https://onesignal.com/) — Push and in-app messaging.
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) — Public SDKs, API specification, MCP server and agent skills for drafting, scheduling and publishing social posts through a hosted service; connected accounts and credentials required. Source/vendor capability reference, with unverified business effects; [source review](docs/community-resource-reviews.md#bulkpublish), 2026-09-30.
+- [TokPortal](https://developers.tokportal.com/mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers. The MCP connector separates workspace quotes from paid actions. [Vendor evidence and limits](docs/community-resource-reviews.md#tokportal), checked 2026-12-28.
 
 ### Creative Production and DCO
 
